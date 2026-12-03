@@ -749,6 +749,11 @@ _fp_expx
 ;===============================================================
 ;POW(x,y)	X**Y
 ;===============================================================
+;
+; TODO if Y is large just use normal power function to avoid 
+; precision loss from chained multiplies
+; TODO if Y is larger the 32 bits in size we should handle that
+;
 _FP_POW:	; FPac = POW(FPac,FParg)
 ;	X == 0 ?
 	FPac_TST
