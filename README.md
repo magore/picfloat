@@ -132,12 +132,13 @@ I/O: 32bit BCD: convert up to 32bit numbers to BCD and output results in ASCII, 
   * I believe that prior to this project that PIC assembler support for floating point functions, and good macro support in general, has been seriously lacking.
   * Keep in mind the limited numeric resolution resulting from the number formats themselves when doing computations! Take a small number, say delta, and add another number that is larger in magnitude by 2**(bits of precision) - the delta contribution is lost.. A good example of this problem occurs when passing two angles near 90 degrees that differ by a small ammont - if you are depending on measuring small changes in these angles your results will  have large unexpected errors - so take time to understand this limit and rework your computations as required. No amount of design given to a mathematical functions can compensate from being badly used. (But please feel free to fix any bugs you may find in my code 8-)
 
+### Test Results from the Paranoia math tests
+   * One warning results comes from the paranoia test `X^((X + 1) / (X - 1))` which calls the POW function.  However when my POW function detects integer exponents it uses a fast method similar to how multiply works with shifts and addes but instead uses shifts and multiplies. This unfortunately starts loosing precision when there are a large number of multiplies. I plan to fix that soon by calling the normal POW function that uses LOG and EXP for large integer arguments
 ___
 
 ### Misc
   * If anyone is interested in tools to make interpreters I would suggest using the COCOR compiler construction toolset by Frankie Arzu
   * comes with easy to use examples
-
 
 ### Support Links
 
@@ -148,8 +149,6 @@ ___
   * http://sourceforge.net/projects/psim
   * http://gputils.sourceforge.net/
 
-### Test Results from the Paranoia math tests
-   * One warning results comes from the paranoia test `X^((X + 1) / (X - 1))` which calls the POW function.  However when my POW function detects integer exponents it uses a fast method similar to how multiply works with shifts and addes but instead uses shifts and multiplies. This unfortunately starts loosing precision when there are a large number of multiplies. I plan to fix that soon by calling the normal POW function that uses LOG and EXP for large integer arguments
 ___
 
 ## Files
