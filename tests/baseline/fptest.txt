@@ -4234,7 +4234,7 @@ TAN(-298.0000000000)==+1.88072647e+00, AbsErr: -1.07470410e-09, RelBits=+30.70
 cycles:    15527, Stack depth:5
 TAN(-297.0000000000)==+1.96261050e+00, AbsErr: +7.43443462e-09, RelBits=+27.98
 cycles:    15605, Stack depth:5
-TAN(-296.0000000000)==+2.05030384e+00, AbsErr: +3.36352768e-09, RelBits=+29.18
+TAN(-296.0000000000)==+2.05030384e+00, AbsErr: +3.36352812e-09, RelBits=+29.18
 cycles:    15250, Stack depth:5
 TAN(-295.0000000000)==+2.14450691e+00, AbsErr: +1.15563679e-08, RelBits=+27.47
 cycles:    15369, Stack depth:5
@@ -4682,7 +4682,7 @@ TAN(-74.0000000000)==-3.48741444e+00, AbsErr: -5.56342572e-09, RelBits=+29.22
 cycles:    15866, Stack depth:5
 TAN(-73.0000000000)==-3.27085260e+00, AbsErr: -1.54658566e-08, RelBits=+27.66
 cycles:    15903, Stack depth:5
-TAN(-72.0000000000)==-3.07768351e+00, AbsErr: -2.31911685e-08, RelBits=+26.98
+TAN(-72.0000000000)==-3.07768351e+00, AbsErr: -2.31911690e-08, RelBits=+26.98
 cycles:    15786, Stack depth:5
 TAN(-71.0000000000)==-2.90421085e+00, AbsErr: -2.89420394e-08, RelBits=+26.58
 cycles:    16176, Stack depth:5
@@ -4970,7 +4970,7 @@ TAN(70.0000000000)==+2.74747738e+00, AbsErr: +3.51704830e-08, RelBits=+26.22
 cycles:    15950, Stack depth:5
 TAN(71.0000000000)==+2.90421085e+00, AbsErr: +2.89420394e-08, RelBits=+26.58
 cycles:    16175, Stack depth:5
-TAN(72.0000000000)==+3.07768351e+00, AbsErr: +2.31911685e-08, RelBits=+26.98
+TAN(72.0000000000)==+3.07768351e+00, AbsErr: +2.31911690e-08, RelBits=+26.98
 cycles:    15785, Stack depth:5
 TAN(73.0000000000)==+3.27085260e+00, AbsErr: +1.54658566e-08, RelBits=+27.66
 cycles:    15902, Stack depth:5
@@ -5418,7 +5418,7 @@ TAN(294.0000000000)==-2.24603675e+00, AbsErr: -2.17771028e-08, RelBits=+26.62
 cycles:    15311, Stack depth:5
 TAN(295.0000000000)==-2.14450691e+00, AbsErr: -1.15563679e-08, RelBits=+27.47
 cycles:    15368, Stack depth:5
-TAN(296.0000000000)==-2.05030384e+00, AbsErr: -3.36352768e-09, RelBits=+29.18
+TAN(296.0000000000)==-2.05030384e+00, AbsErr: -3.36352812e-09, RelBits=+29.18
 cycles:    15249, Stack depth:5
 TAN(297.0000000000)==-1.96261050e+00, AbsErr: -7.43443462e-09, RelBits=+27.98
 cycles:    15604, Stack depth:5

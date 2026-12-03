@@ -1,4 +1,4 @@
-make[1]: Entering directory '/share/embedded/math/PICFLOAT/MATH/picfloat/tests'
+make[1]: Entering directory '/share/embedded/math/PICFLOAT/picfloat/tests'
 cp -f ../picfp.lst .
 cp -f ../picfp.hex .
 cp -f psim-0.4/psim .
@@ -27,4 +27,4 @@ Input: +0
 Result: 0.00000000E+00
 halted
 294764  07fe: nop             W=1a  S=......DC  TMR0=dd
-> make[1]: Leaving directory '/share/embedded/math/PICFLOAT/MATH/picfloat/tests'
+> make[1]: Leaving directory '/share/embedded/math/PICFLOAT/picfloat/tests'

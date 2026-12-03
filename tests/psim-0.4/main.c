@@ -21,12 +21,17 @@
 
 #include <stdio.h>
 #include <stdarg.h>
+#include <stdlib.h>
 #include <string.h>
 
 #include "pic.h"
 #ifdef VIDEO
 #include "display.h"
 #endif
+
+extern void fatal (int retval, char *fmt, ...);
+extern void pic_init(char *name);
+extern void sim_pic();
 
 extern char *progname;
 

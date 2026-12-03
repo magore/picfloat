@@ -152,7 +152,7 @@ char *disassemble_inst (word inst, char *buffer);
 
 /* in picio.c: */
 
-int buttonl, buttonr;
+extern int buttonl, buttonr;
 
 regrdfcn porta_rd, trisa_rd, portb_rd, trisb_rd;
 regwrfcn porta_wr, trisa_wr, portb_wr, trisb_wr;

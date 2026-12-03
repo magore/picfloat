@@ -21,6 +21,7 @@
 
 #include <stdio.h>
 #include <stdarg.h>
+#include <stdlib.h>
 #include <string.h>
 
 #include "pic.h"
@@ -117,7 +118,7 @@ void pic_init(char *name)
 }
 
 
-sim_pic()
+void sim_pic()
 {
   while (! quit)
     {

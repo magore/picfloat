@@ -148,6 +148,8 @@ ___
   * http://sourceforge.net/projects/psim
   * http://gputils.sourceforge.net/
 
+### Test Results from the Paranoia math tests
+   * One warning results comes from the paranoia test `X^((X + 1) / (X - 1))` which calls the POW function.  However when my POW function detects integer exponents it uses a fast method similar to how multiply works with shifts and addes but instead uses shifts and multiplies. This unfortunately starts loosing precision when there are a large number of multiplies. I plan to fix that soon by calling the normal POW function that uses LOG and EXP for large integer arguments
 ___
 
 ## Files
