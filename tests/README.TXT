@@ -43,8 +43,7 @@ Note:
 ;  Waterloo Ont
 ;  N2L 5N4
 ;  Phone:       519-884-4943 home
-;  Fax:         519-885-0548 fax
-;  Email:       magore@sympatico.ca - or - magore@uwaterloo.ca
+;  Email:       magore@sympatico.ca
 ; ========================================================================
 ; ========================================================================
 ; ***** Please Use TABS = 4 when viewing this file ****

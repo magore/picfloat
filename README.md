@@ -53,7 +53,7 @@ ___
   405 Midwood Cres.
   Waterloo Ont
   N2L 5N4
-  Email:       magore@sympatico.ca - or - magore@uwaterloo.ca
+  Email:       magore@sympatico.ca
 
 ## PIC Floating point library - PIC Assembler code
 ### Background
